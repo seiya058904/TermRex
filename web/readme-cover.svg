@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">TermRex</title>
+<desc id="desc">A terminal cursor and a setting sun made of dot cells above a desert horizon.</desc>
+<defs>
+<g id="pair">
+<circle cx="0" cy="0" r="5" fill="#d2ed64"/>
+<circle cx="13" cy="0" r="5" fill="#d2ed64"/>
+<circle cx="0" cy="13" r="5" fill="#d2ed64"/>
+<circle cx="13" cy="13" r="5" fill="#d2ed64"/>
+</g>
+</defs>
+<rect x="0" y="0" width="1200" height="520" rx="0" fill="#161d1d"/>
+<use xlink:href="#pair" transform="translate(858 52) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(884 52) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(910 52) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(936 52) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(806 80) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(832 80) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(858 80) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(884 80) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(910 80) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(936 80) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(962 80) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(988 80) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(780 108) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(806 108) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(832 108) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(858 108) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(884 108) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(910 108) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(936 108) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(962 108) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(988 108) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(1014 108) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(754 136) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(780 136) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(806 136) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(832 136) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(858 136) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(884 136) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(910 136) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(936 136) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(962 136) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(988 136) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(1014 136) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(1040 136) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(754 164) rotate(0) scale(1)"/>
+<use xlink:href="#pair" transform="translate(780 164) rotate(0) scale(1)"/>
+<use xlink:href="#pair" transform="translate(806 164) rotate(0) scale(1)"/>
+<use xlink:href="#pair" transform="translate(832 164) rotate(0) scale(1)"/>
+<use xlink:href="#pair" transform="translate(858 164) rotate(0) scale(1)"/>
+<use xlink:href="#pair" transform="translate(884 164) rotate(0) scale(1)"/>
+<use xlink:href="#pair" transform="translate(910 164) rotate(0) scale(1)"/>
+<use xlink:href="#pair" transform="translate(936 164) rotate(0) scale(1)"/>
+<use xlink:href="#pair" transform="translate(962 164) rotate(0) scale(1)"/>
+<use xlink:href="#pair" transform="translate(988 164) rotate(0) scale(1)"/>
+<use xlink:href="#pair" transform="translate(1014 164) rotate(0) scale(1)"/>
+<use xlink:href="#pair" transform="translate(1040 164) rotate(0) scale(1)"/>
+<use xlink:href="#pair" transform="translate(728 192) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(754 192) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(780 192) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(806 192) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(832 192) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(858 192) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(884 192) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(910 192) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(936 192) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(962 192) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(988 192) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(1014 192) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(1040 192) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(1066 192) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(728 220) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(754 220) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(780 220) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(806 220) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(832 220) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(858 220) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(884 220) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(910 220) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(936 220) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(962 220) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(988 220) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(1014 220) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(1040 220) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(1066 220) rotate(0) scale(0.9)"/>
+<use xlink:href="#pair" transform="translate(754 248) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(780 248) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(806 248) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(832 248) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(858 248) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(884 248) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(910 248) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(936 248) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(962 248) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(988 248) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(1014 248) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(1040 248) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(1066 248) rotate(0) scale(0.7)"/>
+<use xlink:href="#pair" transform="translate(754 276) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(780 276) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(806 276) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(832 276) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(858 276) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(884 276) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(910 276) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(936 276) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(962 276) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(988 276) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(1014 276) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(1040 276) rotate(0) scale(0.6)"/>
+<use xlink:href="#pair" transform="translate(754 304) rotate(0) scale(0.5)"/>
+<use xlink:href="#pair" transform="translate(780 304) rotate(0) scale(0.5)"/>
+<use xlink:href="#pair" transform="translate(806 304) rotate(0) scale(0.5)"/>
+<use xlink:href="#pair" transform="translate(832 304) rotate(0) scale(0.5)"/>
+<use xlink:href="#pair" transform="translate(858 304) rotate(0) scale(0.5)"/>
+<use xlink:href="#pair" transform="translate(884 304) rotate(0) scale(0.5)"/>
+<use xlink:href="#pair" transform="translate(910 304) rotate(0) scale(0.5)"/>
+<use xlink:href="#pair" transform="translate(936 304) rotate(0) scale(0.5)"/>
+<use xlink:href="#pair" transform="translate(962 304) rotate(0) scale(0.5)"/>
+<use xlink:href="#pair" transform="translate(988 304) rotate(0) scale(0.5)"/>
+<use xlink:href="#pair" transform="translate(1014 304) rotate(0) scale(0.5)"/>
+<use xlink:href="#pair" transform="translate(1040 304) rotate(0) scale(0.5)"/>
+<use xlink:href="#pair" transform="translate(780 332) rotate(0) scale(0.4)"/>
+<use xlink:href="#pair" transform="translate(806 332) rotate(0) scale(0.4)"/>
+<use xlink:href="#pair" transform="translate(832 332) rotate(0) scale(0.4)"/>
+<use xlink:href="#pair" transform="translate(858 332) rotate(0) scale(0.4)"/>
+<use xlink:href="#pair" transform="translate(884 332) rotate(0) scale(0.4)"/>
+<use xlink:href="#pair" transform="translate(910 332) rotate(0) scale(0.4)"/>
+<use xlink:href="#pair" transform="translate(936 332) rotate(0) scale(0.4)"/>
+<use xlink:href="#pair" transform="translate(962 332) rotate(0) scale(0.4)"/>
+<use xlink:href="#pair" transform="translate(988 332) rotate(0) scale(0.4)"/>
+<use xlink:href="#pair" transform="translate(1014 332) rotate(0) scale(0.4)"/>
+<path fill="#161d1d" d="M640 320H816V266H776V218H791V250H816V177H838V227H862V204H877V245H838V320H986V276H970V236H980V266H986V214H1001V320H1198V432H640Z"/>
+<path fill="none" d="M0 330H1200M55 350h122m30 0h31m749 14h89m-573 0h189" stroke="#d2ed64" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="43" y="238" fill="#d2ed64" font-family="Courier New,monospace" font-size="133" font-weight="bold" letter-spacing="-7">TermRex</text>
+<rect x="569" y="151" width="55" height="97" rx="0" fill="#d2ed64"/>
+<path fill="none" d="M49 56L70 72L49 88M86 88H116" stroke="#d2ed64" stroke-width="7"/>
+</svg>

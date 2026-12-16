@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="web/readme-cover.svg" width="100%" alt="TermRex — A terminal cursor and a setting sun made of dot cells above a desert horizon." />
+</p>
+
 <!-- project:start -->
 <div align="center">
 
